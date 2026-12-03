@@ -1,0 +1,59 @@
+{
+  "centerpiece": {
+    "file": "centerpiece.webp",
+    "aspect": 1.3719185423365488
+  },
+  "railing": {
+    "file": "railing.webp",
+    "aspect": 2.0189274447949526,
+    "postRatio": 0.11805555555555555
+  },
+  "tree": {
+    "file": "tree.webp",
+    "aspect": 1.440225035161744
+  },
+  "tall_plant": {
+    "file": "tall_plant.webp",
+    "aspect": 1.1228070175438596
+  },
+  "bush": {
+    "file": "bush.webp",
+    "aspect": 1.9922178988326849
+  },
+  "ground_light": {
+    "file": "ground_light.webp",
+    "aspect": 0.30859375
+  },
+  "hanging_light": {
+    "file": "hanging_light.webp",
+    "aspect": 0.30859375
+  },
+  "water_flower": {
+    "file": "water_flower.webp",
+    "aspect": 1.606694560669456
+  },
+  "floating_leaf": {
+    "file": "floating_leaf.webp",
+    "aspect": 1.5207920792079208
+  },
+  "background": {
+    "file": "background-v2.jpg",
+    "aspect": 2.2998790810157193
+  },
+  "T-paving": {
+    "file": "T-paving.jpg",
+    "aspect": 1.0
+  },
+  "T-stone": {
+    "file": "T-stone.jpg",
+    "aspect": 1.0
+  },
+  "T-grass": {
+    "file": "T-grass.jpg",
+    "aspect": 1.0
+  },
+  "T-water": {
+    "file": "T-water.jpg",
+    "aspect": 1.0
+  }
+}

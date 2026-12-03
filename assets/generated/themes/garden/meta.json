@@ -1,0 +1,67 @@
+{
+  "centerpiece": {
+    "file": "centerpiece.webp",
+    "aspect": 1.1485053037608486
+  },
+  "railing": {
+    "file": "railing.webp",
+    "aspect": 2.218370883882149,
+    "postRatio": 0.16704936854190586
+  },
+  "tree": {
+    "file": "tree.webp",
+    "aspect": 1.3527080581241744
+  },
+  "tall_plant": {
+    "file": "tall_plant.webp",
+    "aspect": 0.8857421875
+  },
+  "bush": {
+    "file": "bush.webp",
+    "aspect": 2.098360655737705
+  },
+  "ground_light": {
+    "file": "ground_light.webp",
+    "aspect": 0.625
+  },
+  "hanging_light": {
+    "file": "hanging_light.webp",
+    "aspect": 0.541015625
+  },
+  "water_flower": {
+    "file": "water_flower.webp",
+    "aspect": 1.310580204778157
+  },
+  "floating_leaf": {
+    "file": "floating_leaf.webp",
+    "aspect": 1.4275092936802973
+  },
+  "background": {
+    "file": "background-v2.jpg",
+    "aspect": 2.2998790810157193
+  },
+  "T-paving": {
+    "file": "T-paving.jpg",
+    "aspect": 1.499267935578331
+  },
+  "T-stone": {
+    "file": "T-stone.jpg",
+    "aspect": 1.499267935578331
+  },
+  "T-grass": {
+    "file": "T-grass.jpg",
+    "aspect": 1.499267935578331
+  },
+  "T-water": {
+    "file": "T-water.jpg",
+    "aspect": 1.0
+  },
+  "T-caustics": {
+    "file": "T-caustics.jpg",
+    "aspect": 1.499267935578331
+  },
+  "ripple": {
+    "file": "ripple.webp",
+    "aspect": 1.0
+  }
+}

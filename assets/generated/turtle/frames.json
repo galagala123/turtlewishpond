@@ -1,0 +1,54 @@
+{
+  "source": "assets/reference/turtle_spritesheet_draft.png",
+  "frameSize": [
+    184,
+    172
+  ],
+  "anchor": [
+    92,
+    163
+  ],
+  "animations": {
+    "idle": [
+      "C-01_idle_01.png",
+      "C-01_idle_02.png",
+      "C-01_idle_03.png",
+      "C-01_idle_04.png",
+      "C-01_idle_05.png",
+      "C-01_idle_06.png"
+    ],
+    "walk": [
+      "C-01_walk_01.png",
+      "C-01_walk_02.png",
+      "C-01_walk_03.png",
+      "C-01_walk_04.png",
+      "C-01_walk_05.png",
+      "C-01_walk_06.png",
+      "C-01_walk_07.png",
+      "C-01_walk_08.png"
+    ],
+    "toss": [
+      "C-01_toss_01.png",
+      "C-01_toss_02.png",
+      "C-01_toss_03.png",
+      "C-01_toss_04.png",
+      "C-01_toss_05.png",
+      "C-01_toss_06.png",
+      "C-01_toss_07.png"
+    ],
+    "wish": [
+      "C-01_wish_01.png",
+      "C-01_wish_02.png",
+      "C-01_wish_03.png",
+      "C-01_wish_04.png",
+      "C-01_wish_05.png"
+    ],
+    "sit": [
+      "C-01_sit_01.png",
+      "C-01_sit_02.png",
+      "C-01_sit_03.png",
+      "C-01_sit_04.png",
+      "C-01_sit_05.png"
+    ]
+  }
+}
